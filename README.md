@@ -46,7 +46,6 @@ Hit calculate and it'll show your score breakdown.
 
 Credits
 
-Made by ruxh_alt (reddit)
 
 If this helped you out, feel free to drop a star on this repo. Good luck to everyone with their results, and please wish me luck for JEE because I'm going to need it.
 
