@@ -1,5 +1,7 @@
 UCEED 2026 Score Calculator
 
+Built by [Aarush Rawal](https://aaruxhhh.github.io/).
+
 This is a simple tool I built to help calculate Part A scores for UCEED 2026.
 
 If you've checked your response sheet, you probably noticed that the question order is completely shuffled compared to the official paper. Manually mapping 57 questions is a massive headache, so I made this to automate the process.
